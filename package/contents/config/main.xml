@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="Connection">
+    <entry name="serverUrl" type="String"><default></default></entry>
+    <entry name="database" type="String"><default></default></entry>
+    <entry name="login" type="String"><default></default></entry>
+    <entry name="transport" type="String"><default>auto</default></entry>
+    <entry name="companyId" type="Int"><default>0</default></entry>
+    <!-- "wallet" (KWallet, recommended) or "config" (plain text in the applet config) -->
+    <entry name="secretStore" type="String"><default>wallet</default></entry>
+    <entry name="walletEntry" type="String"><default></default></entry>
+    <!-- apikey (recommended, required with two-step verification) | password (login + password over JSON-RPC) -->
+    <entry name="authMethod" type="String"><default>apikey</default></entry>
+    <!-- the API key or the password, when not kept in KWallet -->
+    <entry name="apiKeyPlain" type="Password"><default></default></entry>
+    <entry name="demoMode" type="Bool"><default>false</default></entry>
+  </group>
+  <group name="Cards">
+    <!-- auto = every card whose Odoo app is installed, in cardOrder, minus hiddenCards;
+         executive/sales/finance/operations = fixed templates; custom = cardOrder lists the shown cards (0.1) -->
+    <entry name="preset" type="String"><default>auto</default></entry>
+    <entry name="cardOrder" type="StringList"><default></default></entry>
+    <entry name="hiddenCards" type="StringList"><default></default></entry>
+    <!-- id=WxH overrides of the card size in grid cells -->
+    <entry name="cardSizes" type="StringList"><default></default></entry>
+    <!-- pages (one page per section, tabs) | sections (all sections one under the other) | flat (one grid) -->
+    <entry name="groupMode" type="String"><default>pages</default></entry>
+    <entry name="currentPage" type="String"><default></default></entry>
+    <!-- id=group: cards the user moved to another section / page -->
+    <entry name="cardGroups" type="StringList"><default></default></entry>
+    <!-- full screen presentation -->
+    <entry name="slideSeconds" type="Int"><default>20</default><min>5</min><max>600</max></entry>
+    <entry name="slideAuto" type="Bool"><default>true</default></entry>
+    <entry name="groupOrder" type="StringList"><default>sales,finance,operations,productivity</default></entry>
+    <entry name="collapsedGroups" type="StringList"><default></default></entry>
+    <!-- written by the widget after probing the server: id=ok|nomodule|denied|nouser|error -->
+    <entry name="cardStatus" type="StringList"><default></default></entry>
+    <entry name="compactKpi" type="String"><default>sales.total</default></entry>
+    <entry name="period" type="String"><default>today</default></entry>
+  </group>
+  <group name="General">
+    <entry name="refreshMinutes" type="Int"><default>5</default><min>1</min><max>240</max></entry>
+    <entry name="notifications" type="Bool"><default>true</default></entry>
+    <entry name="privacyMode" type="Bool"><default>false</default></entry>
+    <entry name="compactNumbers" type="Bool"><default>true</default></entry>
+  </group>
+</kcfg>
