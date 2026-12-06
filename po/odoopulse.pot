@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: odoopulse\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 21:58+0200\n"
+"POT-Creation-Date: 2026-12-06 12:50+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -721,7 +721,7 @@ msgid "Set API key…"
 msgstr ""
 
 #: contents/ui/config/ConfigConnection.qml:202 contents/ui/Dashboard.qml:444
-#: contents/ui/FullRepresentation.qml:40 contents/ui/main.qml:27
+#: contents/ui/FullRepresentation.qml:40 contents/ui/main.qml:28
 #: contents/ui/Presenter.qml:14
 #, kde-format
 msgid "Odoo Pulse"
@@ -1038,7 +1038,7 @@ msgstr ""
 msgid "Arrange cards"
 msgstr ""
 
-#: contents/ui/FullRepresentation.qml:110 contents/ui/main.qml:63
+#: contents/ui/FullRepresentation.qml:110 contents/ui/main.qml:64
 #, kde-format
 msgid "Full screen"
 msgstr ""
@@ -1053,7 +1053,7 @@ msgstr ""
 msgid "Refresh now"
 msgstr ""
 
-#: contents/ui/FullRepresentation.qml:132 contents/ui/main.qml:57
+#: contents/ui/FullRepresentation.qml:132 contents/ui/main.qml:58
 #, kde-format
 msgid "Open Odoo"
 msgstr ""
@@ -1179,17 +1179,17 @@ msgstr ""
 msgid "Show all cards"
 msgstr ""
 
-#: contents/ui/main.qml:40
+#: contents/ui/main.qml:41
 #, kde-format
 msgid "Offline – showing cached data"
 msgstr ""
 
-#: contents/ui/main.qml:51
+#: contents/ui/main.qml:52
 #, kde-format
 msgid "Refresh"
 msgstr ""
 
-#: contents/ui/main.qml:69
+#: contents/ui/main.qml:70
 #, kde-format
 msgid "Privacy mode"
 msgstr ""

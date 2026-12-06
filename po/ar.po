@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: odoopulse\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 21:58+0200\n"
+"POT-Creation-Date: 2026-12-06 12:48+0200\n"
 "PO-Revision-Date: 2026-12-05 20:30+0200\n"
 "Last-Translator: Odoo Pulse contributors\n"
 "Language-Team: Arabic\n"
@@ -557,13 +557,21 @@ msgstr "هذا الشهر"
 
 #: contents/ui/config/ConfigConnection.qml:45
 #, kde-format
-msgid "The key contains non-Latin letters: it was probably typed with another keyboard layout. Paste it again with the English layout."
-msgstr "المفتاح فيه حروف غير لاتينية: غالباً كُتب بلغة لوحة مفاتيح أخرى. الصقه مرة أخرى بالتخطيط الإنجليزي."
+msgid ""
+"The key contains non-Latin letters: it was probably typed with another "
+"keyboard layout. Paste it again with the English layout."
+msgstr ""
+"المفتاح فيه حروف غير لاتينية: غالباً كُتب بلغة لوحة مفاتيح أخرى. الصقه مرة "
+"أخرى بالتخطيط الإنجليزي."
 
 #: contents/ui/config/ConfigConnection.qml:46
 #, kde-format
-msgid "This does not look like an Odoo API key (40 characters, 0–9 and a–f; this one has %1). Copy it again from Odoo, or sign in with the password instead."
-msgstr "هذا لا يبدو مفتاح API لأودو (40 حرفاً من 0–9 و a–f، وهذا فيه %1). انسخه مرة أخرى من أودو، أو سجّل الدخول بكلمة المرور."
+msgid ""
+"This does not look like an Odoo API key (40 characters, 0–9 and a–f; this "
+"one has %1). Copy it again from Odoo, or sign in with the password instead."
+msgstr ""
+"هذا لا يبدو مفتاح API لأودو (40 حرفاً من 0–9 و a–f، وهذا فيه %1). انسخه مرة "
+"أخرى من أودو، أو سجّل الدخول بكلمة المرور."
 
 #: contents/ui/config/ConfigConnection.qml:69
 #, kde-format
@@ -582,8 +590,12 @@ msgstr "متصل بأودو %1 (%2) باسم %3 · %4"
 
 #: contents/ui/config/ConfigConnection.qml:84
 #, kde-format
-msgid "Login or password rejected by the server. If this user has two-step verification, use an API key."
-msgstr "رفض الخادم اسم الدخول أو كلمة المرور. إذا كان المستخدم مفعّلاً للتحقق بخطوتين فاستخدم مفتاح API."
+msgid ""
+"Login or password rejected by the server. If this user has two-step "
+"verification, use an API key."
+msgstr ""
+"رفض الخادم اسم الدخول أو كلمة المرور. إذا كان المستخدم مفعّلاً للتحقق بخطوتين "
+"فاستخدم مفتاح API."
 
 #: contents/ui/config/ConfigConnection.qml:85
 #, kde-format
@@ -712,7 +724,7 @@ msgid "Set API key…"
 msgstr "تعيين مفتاح API…"
 
 #: contents/ui/config/ConfigConnection.qml:202 contents/ui/Dashboard.qml:444
-#: contents/ui/FullRepresentation.qml:40 contents/ui/main.qml:27
+#: contents/ui/FullRepresentation.qml:40 contents/ui/main.qml:28
 #: contents/ui/Presenter.qml:14
 #, kde-format
 msgid "Odoo Pulse"
@@ -770,8 +782,14 @@ msgstr "الصق مفتاح API"
 
 #: contents/ui/config/ConfigConnection.qml:249
 #, kde-format
-msgid "Signs in with the Odoo login and password over JSON-RPC. Does not work for users with two-step verification (use an API key then), nor on servers that switched the external API off."
-msgstr "يسجّل الدخول باسم المستخدم وكلمة المرور عبر JSON-RPC. لا يعمل مع المستخدمين المفعّل لهم التحقق بخطوتين (استخدم مفتاح API عندها)، ولا مع الخوادم التي أوقفت الـ API الخارجي."
+msgid ""
+"Signs in with the Odoo login and password over JSON-RPC. Does not work for "
+"users with two-step verification (use an API key then), nor on servers that "
+"switched the external API off."
+msgstr ""
+"يسجّل الدخول باسم المستخدم وكلمة المرور عبر JSON-RPC. لا يعمل مع المستخدمين "
+"المفعّل لهم التحقق بخطوتين (استخدم مفتاح API عندها)، ولا مع الخوادم التي "
+"أوقفت الـ API الخارجي."
 
 #: contents/ui/config/ConfigConnection.qml:250
 #, kde-format
@@ -1066,7 +1084,7 @@ msgstr "إضافة كارت"
 msgid "Arrange cards"
 msgstr "ترتيب الكروت"
 
-#: contents/ui/FullRepresentation.qml:110 contents/ui/main.qml:63
+#: contents/ui/FullRepresentation.qml:110 contents/ui/main.qml:64
 #, kde-format
 msgid "Full screen"
 msgstr "ملء الشاشة"
@@ -1081,7 +1099,7 @@ msgstr "وضع الخصوصية: إخفاء المبالغ"
 msgid "Refresh now"
 msgstr "تحديث الآن"
 
-#: contents/ui/FullRepresentation.qml:132 contents/ui/main.qml:57
+#: contents/ui/FullRepresentation.qml:132 contents/ui/main.qml:58
 #, kde-format
 msgid "Open Odoo"
 msgstr "فتح أودو"
@@ -1107,8 +1125,12 @@ msgstr "لم يتم العثور على مفتاح API. عيّنه من إعدا
 
 #: contents/ui/FullRepresentation.qml:149
 #, kde-format
-msgid "Odoo rejected the login or password. Users with two-step verification must use an API key."
-msgstr "رفض أودو اسم الدخول أو كلمة المرور. المستخدمون المفعّل لهم التحقق بخطوتين يجب أن يستخدموا مفتاح API."
+msgid ""
+"Odoo rejected the login or password. Users with two-step verification must "
+"use an API key."
+msgstr ""
+"رفض أودو اسم الدخول أو كلمة المرور. المستخدمون المفعّل لهم التحقق بخطوتين يجب "
+"أن يستخدموا مفتاح API."
 
 #: contents/ui/FullRepresentation.qml:150
 #, kde-format
@@ -1207,17 +1229,17 @@ msgstr "الكروت تحتاج تطبيقات أودو أو صلاحيات لا
 msgid "Show all cards"
 msgstr "إظهار كل الكروت"
 
-#: contents/ui/main.qml:40
+#: contents/ui/main.qml:41
 #, kde-format
 msgid "Offline – showing cached data"
 msgstr "غير متصل – عرض البيانات المخزنة"
 
-#: contents/ui/main.qml:51
+#: contents/ui/main.qml:52
 #, kde-format
 msgid "Refresh"
 msgstr "تحديث"
 
-#: contents/ui/main.qml:69
+#: contents/ui/main.qml:70
 #, kde-format
 msgid "Privacy mode"
 msgstr "وضع الخصوصية"

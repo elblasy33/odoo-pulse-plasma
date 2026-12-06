@@ -15,7 +15,8 @@ PlasmoidItem {
         onLoaded: { item.show(); item.requestActivate(); }
     }
 
-    Plasmoid.icon: "office-chart-area-stacked"
+    // own icon shipped in the package (theme icon as fallback in metadata.json)
+    Plasmoid.icon: Qt.resolvedUrl("../icons/odoo-pulse.svg")
     Plasmoid.backgroundHints: PlasmaCore.Types.DefaultBackground | PlasmaCore.Types.ConfigurableBackground
     Plasmoid.configurationRequired: !dashboard.configured
     Plasmoid.status: dashboard.alertCount > 0 ? PlasmaCore.Types.ActiveStatus : PlasmaCore.Types.PassiveStatus

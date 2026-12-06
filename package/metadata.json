@@ -2,12 +2,13 @@
     "KPlugin": {
         "Authors": [
             {
-                "Name": "Odoo Pulse contributors"
+                "Name": "elblasy33",
+                "Name[ar]": "elblasy33"
             }
         ],
         "Category": "Online Services",
-        "Description": "Live business analytics from any standard Odoo server",
-        "Description[ar]": "تحليلات أعمال حية من أي سيرفر أودو قياسي",
+        "Description": "Live business KPIs from any standard Odoo server (14–20): sales, finance, inventory, CRM, POS",
+        "Description[ar]": "مؤشرات أعمال حية من أي سيرفر أودو قياسي (14–20): المبيعات والمالية والمخزون وCRM ونقاط البيع",
         "EnabledByDefault": true,
         "FormFactors": [
             "desktop",
@@ -18,7 +19,9 @@
         "License": "GPL-3.0-or-later",
         "Name": "Odoo Pulse",
         "Name[ar]": "نبض أودو",
-        "Version": "0.1.0"
+        "Version": "1.0.0",
+        "Website": "https://github.com/elblasy33/odoo-pulse-plasma",
+        "BugReportUrl": "https://github.com/elblasy33/odoo-pulse-plasma/issues"
     },
     "KPackageStructure": "Plasma/Applet",
     "X-Plasma-API-Minimum-Version": "6.0"

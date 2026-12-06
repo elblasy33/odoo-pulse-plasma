@@ -1,3 +1,5 @@
+<img src="package/contents/icons/odoo-pulse.svg" width="96" align="right" alt="Odoo Pulse icon">
+
 # Odoo Pulse — KDE Plasma 6 widget for Odoo
 
 Live business KPIs from any standard Odoo server (14 → 20) on your KDE Plasma 6 desktop or panel,
@@ -67,6 +69,13 @@ Keys: ← → flip, Space pause, G whole page / one card, F5 refresh, Esc leave.
 In a panel the widget shows one chosen KPI with its growth and a red dot when something is overdue.
 
 ## Install
+
+**From the KDE Store:** *Add Widgets → Get New Widgets → Download New Plasma Widgets*, search “Odoo Pulse”.
+Or download `odoo-pulse-<version>.plasmoid` from the [releases](https://github.com/elblasy33/odoo-pulse-plasma/releases)
+and run `kpackagetool6 -t Plasma/Applet -i odoo-pulse-<version>.plasmoid`
+(`-u` to upgrade, then `systemctl --user restart plasma-plasmashell`).
+
+**From source:**
 
 ```sh
 git clone https://github.com/elblasy33/odoo-pulse-plasma.git
